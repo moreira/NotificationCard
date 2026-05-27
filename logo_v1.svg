@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#6650a4"/>
+
+  <!-- Flashcard body -->
+  <rect x="30" y="38" width="68" height="52" rx="8" ry="8" fill="#FFFFFF"/>
+
+  <!-- Flashcard fold corner -->
+  <path d="M86 38 L98 38 L98 50 Q98 50 86 50 L86 38 Z" fill="#E8DEF8"/>
+
+  <!-- Notification dot -->
+  <circle cx="98" cy="38" r="10" fill="#EFB8C8"/>
+
+  <!-- Text lines on card -->
+  <rect x="40" y="54" width="28" height="4" rx="2" fill="#625b71"/>
+  <rect x="40" y="64" width="20" height="4" rx="2" fill="#625b71"/>
+
+  <!-- Translation indicator -->
+  <rect x="40" y="74" width="36" height="4" rx="2" fill="#6650a4"/>
+</svg>

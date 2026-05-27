@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Circular background -->
+  <circle cx="64" cy="64" r="56" fill="#D0BCFF"/>
+
+  <!-- Simple card shape -->
+  <rect x="32" y="40" width="64" height="48" rx="8" fill="#FFFFFF"/>
+
+  <!-- Corner fold -->
+  <path d="M80 40 L96 40 L96 56 Q96 56 96 56 L80 56 Z" fill="#E8DEF8"/>
+
+  <!-- Small notification bell -->
+  <path d="M64 50 Q68 50 70 53 L72 58 L76 58 L76 61 L52 61 L52 58 L56 58 L58 53 Q60 50 64 50 Z" fill="#6650a4"/>
+
+  <!-- Word dash -->
+  <rect x="40" y="52" width="18" height="3" rx="1.5" fill="#625b71"/>
+
+  <!-- Translation dash -->
+  <rect x="40" y="62" width="24" height="3" rx="1.5" fill="#6650a4"/>
+</svg>

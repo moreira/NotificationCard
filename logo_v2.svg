@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Rounded square background -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#1C1B1F"/>
+
+  <!-- Flashcard -->
+  <rect x="28" y="36" width="72" height="56" rx="10" fill="#E8DEF8"/>
+
+  <!-- Top visible portion (back of card) -->
+  <rect x="28" y="28" width="72" height="16" rx="6" fill="#D0BCFF"/>
+
+  <!-- Notification bell icon overlay -->
+  <path d="M64 52 L64 52 Q72 52 76 56 L80 62 L84 62 L84 66 L44 66 L44 62 L48 62 L52 56 Q56 52 64 52 Z" fill="#6650a4"/>
+  <circle cx="76" cy="66" r="4" fill="#EFB8C8"/>
+
+  <!-- Text representation -->
+  <rect x="36" y="48" width="24" height="4" rx="2" fill="#625b71"/>
+  <rect x="36" y="58" width="16" height="4" rx="2" fill="#625b71"/>
+</svg>
