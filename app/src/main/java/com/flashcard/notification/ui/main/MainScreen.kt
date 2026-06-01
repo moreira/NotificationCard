@@ -244,12 +244,6 @@ private fun RevealedContent(word: Word) {
         )
         Spacer(modifier = Modifier.height(8.dp))
         Text(
-            text = "─────",
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.primary
-        )
-        Spacer(modifier = Modifier.height(8.dp))
-        Text(
             text = word.translation,
             style = MaterialTheme.typography.headlineMedium,
             textAlign = TextAlign.Center,
@@ -264,8 +258,13 @@ private fun RevealedContent(word: Word) {
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
-        Spacer(modifier = Modifier.height(16.dp))
-        WeightBadge(weight = word.weight)
+        Spacer(modifier = Modifier. height(32.dp))
+        Text(
+            text = word.id.toString().substring(0,6),
+        style = MaterialTheme.typography.labelSmall,
+        textAlign = TextAlign.Center,
+        color = MaterialTheme.colorScheme.onSuefaceVariant
+        )
     }
 }
 
