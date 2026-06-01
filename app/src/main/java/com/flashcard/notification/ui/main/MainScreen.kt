@@ -54,9 +54,9 @@ fun MainScreen(
 ) {
     val uiState by viewModel.uiState.collectAsState()
 
-    LaunchedEffect(Unit) {
-        viewModel.loadRandomCard()
-    }
+//    LaunchedEffect(Unit) {
+//        viewModel.loadRandomCard()
+//    }
 
     Scaffold(
         topBar = {
