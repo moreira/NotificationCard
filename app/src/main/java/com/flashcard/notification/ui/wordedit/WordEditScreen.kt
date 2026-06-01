@@ -149,8 +149,8 @@ private fun WeightSlider(
         Spacer(modifier = Modifier.height(8.dp))
 
         val sliderColor = when {
-            weight <= 33 -> WeightLow
-            weight <= 66 -> WeightMedium
+            weight <= 16 -> WeightLow
+            weight <= 32 -> WeightMedium
             else -> WeightHigh
         }
 
