@@ -14,8 +14,8 @@ data class Word(
 ) {
     companion object {
         const val MIN_WEIGHT = 1
-        const val MAX_WEIGHT = 100
-        const val DEFAULT_WEIGHT = 20
+        const val MAX_WEIGHT = 50
+        const val DEFAULT_WEIGHT = 25
 
         fun isValidWord(text: String): Boolean = text.isNotBlank()
 
